@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Didi Prestige — Couture Tradi-Moderne Sur Mesure à Dakar</title>
+  <meta name="description" content="Didi Prestige, maison de couture tradi-moderne à Dakar. Grands boubous, kaftans, robes de soirée et tenues de cérémonie cousus sur mesure. Vert émeraude & savoir-faire sénégalais.">
+  <meta name="theme-color" content="#065F46">
+
+  <!-- Typographies Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================
+       NAVIGATION
+  ========================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#accueil" class="brand" aria-label="Didi Prestige — Accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="36" height="36" rx="18" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M13 27V13H18.5C22.2 13 24.5 15.2 24.5 20C24.5 24.8 22.2 27 18.5 27H13Z" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M21.5 20H25.5C27.4 20 28.5 18.8 28.5 16.5C28.5 14.2 27.4 13 25.5 13H21.5V27" stroke="currentColor" stroke-width="1.3"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Didi Prestige</span>
+          <span class="brand-sub">Couture &bull; Dakar</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link">Accueil</a>
+        <a href="#etapes" class="nav-link">Votre tenue</a>
+        <a href="#catalogue" class="nav-link">Catalogue</a>
+        <a href="#temoignages" class="nav-link">Témoignages</a>
+        <a href="#contact" class="nav-link" data-open-contact>Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="Rendez-vous en atelier">
+          Prendre rendez-vous
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-backdrop" id="mobileBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <span class="brand-name">Didi Prestige</span>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="#accueil" class="mobile-link">Accueil</a>
+      <a href="#etapes" class="mobile-link">Votre tenue en 3 étapes</a>
+      <a href="#catalogue" class="mobile-link">Catalogue &amp; Tarifs</a>
+      <a href="#temoignages" class="mobile-link">Témoignages</a>
+      <a href="#contact" class="mobile-link" data-open-contact>Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-primary btn-block" data-open-modal="Rendez-vous en atelier">
+        Prendre rendez-vous
+      </button>
+      <p class="mobile-contact-hint">Parcelles Assainies, Dakar &bull; +221 77 222 56 48</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+    <section class="hero" id="accueil">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" class="hero-img">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Couture <strong>Tradi-Moderne</strong> &bull; Parcelles Assainies, Dakar
+          </span>
+
+          <h1 class="hero-title">
+            L’élégance <em>tradi-moderne</em>,<br>
+            cousue pour vous.
+          </h1>
+
+          <p class="hero-subtitle">
+            Des créations sur mesure qui marient la noblesse des tissus sénégalais aux lignes contemporaines. Bazin riche, soie, broderies fines &mdash; chaque pièce est façonnée à la main dans notre atelier dakarois.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#catalogue" class="btn btn-primary btn-lg">
+              <span>Découvrir le catalogue</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" data-open-modal="Création sur mesure">
+              Commander sur mesure
+            </button>
+          </div>
+
+          <div class="hero-stats" aria-label="Chiffres clés Didi Prestige">
+            <div class="hero-stat">
+              <strong>+12 ans</strong>
+              <span>de savoir-faire</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong>1 800+</strong>
+              <span>tenues livrées</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong>7 à 14 j</strong>
+              <span>délai sur mesure</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#etapes" class="hero-scroll" aria-label="Défiler vers la section suivante">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Bandeau signature -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Bazin Riche Brodé</span><i class="marquee-sep">&#10022;</i>
+        <span>Soie &amp; Lin Naturel</span><i class="marquee-sep">&#10022;</i>
+        <span>Coupes Sur Mesure</span><i class="marquee-sep">&#10022;</i>
+        <span>Finitions Faites Main</span><i class="marquee-sep">&#10022;</i>
+        <span>Livraison Dakar &amp; Diaspora</span><i class="marquee-sep">&#10022;</i>
+        <span>Bazin Riche Brodé</span><i class="marquee-sep">&#10022;</i>
+        <span>Soie &amp; Lin Naturel</span><i class="marquee-sep">&#10022;</i>
+        <span>Coupes Sur Mesure</span><i class="marquee-sep">&#10022;</i>
+        <span>Finitions Faites Main</span><i class="marquee-sep">&#10022;</i>
+        <span>Livraison Dakar &amp; Diaspora</span><i class="marquee-sep">&#10022;</i>
+      </div>
+    </div>
+
+    <!-- =========================
+         VOTRE TENUE EN 3 ÉTAPES
+    ========================== -->
+    <section class="section steps-section" id="etapes">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Processus sur mesure</span>
+          <h2 class="section-title">Votre tenue en 3 étapes</h2>
+          <p class="section-subtitle">
+            De la première inspiration au dernier essayage, nous vous accompagnons avec exigence et simplicité pour révéler votre allure.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-column reveal">
+            <div class="step-top">
+              <span class="step-num">01</span>
+              <div class="step-icon-circle" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8-4.9-3.6h6.1L12 3z"></path>
+                </svg>
+              </div>
+            </div>
+            <h3>Votre modèle</h3>
+            <p>
+              Sélectionnez une création signature de notre catalogue ou apportez votre propre inspiration. Notre styliste affine chaque ligne, col et broderie selon votre silhouette et l’occasion.
+            </p>
+            <div class="step-foot">
+              <span>Conseil style personnalisé inclus</span>
+            </div>
+          </article>
+
+          <article class="step-column reveal">
+            <div class="step-top">
+              <span class="step-num">02</span>
+              <div class="step-icon-circle" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+              </div>
+            </div>
+            <h3>Votre tissu</h3>
+            <p>
+              Puisez dans notre sélection de bazins riches, soies fluides, lins fins, dentelles et wax haut de gamme &mdash; ou confiez-nous directement le coupon de votre choix.
+            </p>
+            <div class="step-foot">
+              <span>Tissu atelier ou votre propre coupon</span>
+            </div>
+          </article>
+
+          <article class="step-column reveal">
+            <div class="step-top">
+              <span class="step-num">03</span>
+              <div class="step-icon-circle" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21.3 8.7L8.7 21.3c-.4.4-1 .4-1.4 0l-4.6-4.6c-.4-.4-.4-1 0-1.4L15.3 2.7c.4-.4 1-.4 1.4 0l4.6 4.6c.4.4.4 1 0 1.4z"></path>
+                  <line x1="7.5" y1="10.5" x2="10.5" y2="13.5"></line>
+                  <line x1="10.5" y1="7.5" x2="12.5" y2="9.5"></line>
+                  <line x1="13.5" y1="4.5" x2="16.5" y2="7.5"></line>
+                </svg>
+              </div>
+            </div>
+            <h3>Vos mesures</h3>
+            <p>
+              Rendez-vous dans notre salon privé aux Parcelles Assainies, déplacement à domicile à Dakar, ou prise de mesures guidée en visio pour nos clients de la diaspora.
+            </p>
+            <div class="step-foot">
+              <span>En atelier, à domicile ou en visio</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="steps-bottom-cta reveal">
+          <button type="button" class="btn btn-primary btn-lg" data-open-modal="Création sur mesure">
+            <span>Démarrer ma commande sur mesure</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         CATALOGUE AVEC TARIFS
+    ========================== -->
+    <section class="section catalogue-section" id="catalogue">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Collections &amp; Tarifs</span>
+          <h2 class="section-title">Le Catalogue Signature</h2>
+          <p class="section-subtitle">
+            Chaque modèle est confectionné sur mesure à vos dimensions. Les tarifs indiqués couvrent la coupe, la couture et les broderies main.
+          </p>
+        </div>
+
+        <!-- Filtres catégories -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filtrer le catalogue par catégorie">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tout voir</button>
+          <button type="button" class="filter-btn" data-filter="femme" role="tab" aria-selected="false">Femme</button>
+          <button type="button" class="filter-btn" data-filter="homme" role="tab" aria-selected="false">Homme</button>
+          <button type="button" class="filter-btn" data-filter="ceremonie" role="tab" aria-selected="false">Cérémonie</button>
+        </div>
+
+        <div class="catalogue-grid" id="catalogueGrid">
+          <!-- ===== VUE PAR DÉFAUT & FEMME (3 modèles) ===== -->
+
+          <!-- Femme 1 : Grand Boubou Émeraude -->
+          <article class="product-card reveal" data-categories="all femme">
+            <div class="product-media">
+              <img src="assets/boubou-femme.jpg" alt="Grand Boubou Émeraude en bazin riche brodé pour femme" loading="lazy">
+              <span class="product-tag">Best-seller</span>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Femme</span>
+                <span>10–14 jours</span>
+              </div>
+              <h3 class="product-title">Grand Boubou Émeraude</h3>
+              <p class="product-desc">Bazin riche teint main, broderie ton sur ton et moussor assorti pour un port majestueux.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>85 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Grand Boubou Émeraude" data-price="85 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Homme 1 : Grand Boubou Homme Royal -->
+          <article class="product-card reveal" data-categories="all homme">
+            <div class="product-media">
+              <img src="assets/boubou-homme.jpg" alt="Grand Boubou Homme Royal trois pièces vert émeraude" loading="lazy">
+              <span class="product-tag">Signature</span>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Homme</span>
+                <span>10–14 jours</span>
+              </div>
+              <h3 class="product-title">Grand Boubou Homme Royal</h3>
+              <p class="product-desc">Ensemble 3 pièces en bazin riche émeraude rehaussé de broderies fil blanc et champagne.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>90 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Grand Boubou Homme Royal" data-price="90 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Femme 2 : Robe Tradi-Moderne Prestige -->
+          <article class="product-card reveal" data-categories="all femme">
+            <div class="product-media">
+              <img src="assets/robe-prestige.jpg" alt="Robe Tradi-Moderne Prestige en satin vert émeraude" loading="lazy">
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Femme</span>
+                <span>12–15 jours</span>
+              </div>
+              <h3 class="product-title">Robe Tradi-Moderne Prestige</h3>
+              <p class="product-desc">Coupe sirène contemporaine en satin lumineux et dentelle ajourée pour galas et dîners.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>95 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Robe Tradi-Moderne Prestige" data-price="95 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Femme 3 : Ensemble Taille Basse Chic -->
+          <article class="product-card reveal" data-categories="all femme">
+            <div class="product-media">
+              <img src="assets/ensemble-deux-pieces.jpg" alt="Ensemble Deux-Pièces Chic blanc et vert émeraude" loading="lazy">
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Femme</span>
+                <span>7–10 jours</span>
+              </div>
+              <h3 class="product-title">Ensemble Taille Basse Chic</h3>
+              <p class="product-desc">Haut péplum blanc structuré avec poignets brodés, accompagné d’une jupe fluide émeraude.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>55 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Ensemble Taille Basse Chic" data-price="55 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Homme 2 : Kaftan Signature Homme -->
+          <article class="product-card reveal" data-categories="all homme">
+            <div class="product-media">
+              <img src="assets/kaftan-homme.jpg" alt="Kaftan Signature Homme brodé vert émeraude" loading="lazy">
+              <span class="product-tag">Nouveau</span>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Homme</span>
+                <span>7–10 jours</span>
+              </div>
+              <h3 class="product-title">Kaftan Signature Homme</h3>
+              <p class="product-desc">Tunique longue en coton-soie blanc pur, col officier structuré et broderie géométrique vert émeraude.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>65 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Kaftan Signature Homme" data-price="65 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Homme 3 : Ensemble Tunic Moderne Homme -->
+          <article class="product-card reveal" data-categories="all homme">
+            <div class="product-media">
+              <img src="assets/tunic-homme.jpg" alt="Détail broderies Ensemble Tunic Moderne Homme en bazin vert émeraude" loading="lazy">
+              <span class="product-tag">Atelier</span>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Homme</span>
+                <span>8–12 jours</span>
+              </div>
+              <h3 class="product-title">Ensemble Tunic Moderne</h3>
+              <p class="product-desc">Ensemble deux pièces contemporain, pantalon ajusté et tunique brodée ton sur ton pour une allure épurée.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>75 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Ensemble Tunic Moderne" data-price="75 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== ONGLET CÉRÉMONIE (3 modèles exclusifs, différents de Tout voir) ===== -->
+
+          <!-- Cérémonie 1 : Tenue Mariée & Ngente -->
+          <article class="product-card is-hidden reveal" data-categories="ceremonie">
+            <div class="product-media">
+              <img src="assets/tenue-ceremonie.jpg" alt="Tenue Mariée et Ngente ivoire et vert émeraude" loading="lazy">
+              <span class="product-tag">Haute Couture</span>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Cérémonie &bull; Mariage</span>
+                <span>15–21 jours</span>
+              </div>
+              <h3 class="product-title">Tenue Mariée &amp; Ngente</h3>
+              <p class="product-desc">Silhouette ivoire soulignée de soie émeraude, cape drapée et broderies artisanales d’exception.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>140 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Tenue Mariée & Ngente" data-price="140 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cérémonie 2 : Duo Couple Royal -->
+          <article class="product-card is-hidden reveal" data-categories="ceremonie">
+            <div class="product-media">
+              <img src="assets/duo-couple.jpg" alt="Duo Couple Royal assorti vert émeraude et ivoire" loading="lazy">
+              <span class="product-tag">Exclusif</span>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Cérémonie &bull; Couple</span>
+                <span>15–21 jours</span>
+              </div>
+              <h3 class="product-title">Duo Couple Royal</h3>
+              <p class="product-desc">Tenues femme &amp; homme parfaitement coordonnées en bazin riche et broderies fil champagne assorties.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>195 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Duo Couple Royal" data-price="195 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cérémonie 3 : Parure Grand Boubou de Gala -->
+          <article class="product-card is-hidden reveal" data-categories="ceremonie">
+            <div class="product-media">
+              <img src="assets/parure-gala.jpg" alt="Parure Grand Boubou de Gala vert émeraude et blanc brodé or" loading="lazy">
+              <span class="product-tag">Prestige</span>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>Cérémonie &bull; Gala</span>
+                <span>14–18 jours</span>
+              </div>
+              <h3 class="product-title">Parure Grand Boubou de Gala</h3>
+              <p class="product-desc">Bazin riche haut de gamme teint main, broderie intégrale fil de soie doré et moussor de fête coordonné.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <span class="price-label">À partir de</span>
+                  <strong>125 000 FCFA</strong>
+                </div>
+                <button type="button" class="btn btn-card" data-open-modal="Parure Grand Boubou de Gala" data-price="125 000 FCFA">
+                  Commander
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="catalogue-note reveal">
+          * Les tarifs sont indicatifs (confection sur mesure incluse, hors tissus d’exception fournis sur devis). Tenues de couple et commandes groupées sur demande.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bandeau d'engagement -->
+    <section class="promise-band">
+      <div class="container promise-inner reveal">
+        <div class="promise-text">
+          <span class="promise-eyebrow">Service Dakar &amp; Diaspora</span>
+          <h2>Un essayage privé à Dakar, ou une livraison soignée partout dans le monde.</h2>
+          <p>Expédition express vers Paris, Lyon, Bruxelles, Montréal et New York avec suivi personnalisé.</p>
+        </div>
+        <div class="promise-action">
+          <button type="button" class="btn btn-white btn-lg" data-open-modal="Essayage privé ou commande diaspora">
+            Réserver un créneau
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         TÉMOIGNAGES (3 AVIS)
+    ========================== -->
+    <section class="section testimonials-section" id="temoignages">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Ils nous font confiance</span>
+          <h2 class="section-title">La voix de nos clients</h2>
+          <div class="rating-summary" aria-label="Note moyenne 4,9 sur 5 basée sur 320 avis">
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <strong>4,9 / 5</strong>
+            <span>&bull; Plus de 320 avis vérifiés</span>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Avis 1 -->
+          <article class="testimonial-card reveal">
+            <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+            <div class="card-stars" aria-label="5 étoiles sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              Mon grand boubou émeraude a fait sensation au baptême de ma fille. Les broderies sont d’une finesse rare et la coupe tombait parfaitement dès le tout premier essayage.
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">AD</div>
+              <div>
+                <strong>Aïssatou Diop</strong>
+                <span>Baptême &bull; Mermoz, Dakar</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Avis 2 -->
+          <article class="testimonial-card featured reveal">
+            <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+            <div class="card-stars" aria-label="5 étoiles sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              J’ai commandé mon kaftan blanc et vert émeraude ainsi que le boubou de mon témoin. Délais respectés à la lettre, accueil chaleureux et finitions dignes d’une grande maison.
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">MN</div>
+              <div>
+                <strong>Moussa Ndiaye</strong>
+                <span>Mariage &bull; Ngor, Dakar</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Avis 3 -->
+          <article class="testimonial-card reveal">
+            <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+            <div class="card-stars" aria-label="5 étoiles sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              Même depuis Paris, la prise de mesures en visio avec l’atelier a été fluide et précise. Ma robe tradi-moderne est arrivée à temps pour mon gala, absolument impeccable.
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">FS</div>
+              <div>
+                <strong>Fatou Kiné Sarr</strong>
+                <span>Commande diaspora &bull; Paris</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Marque & Réseaux -->
+        <div class="footer-col footer-brand">
+          <a href="#accueil" class="brand brand-light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="36" height="36" rx="18" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M13 27V13H18.5C22.2 13 24.5 15.2 24.5 20C24.5 24.8 22.2 27 18.5 27H13Z" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M21.5 20H25.5C27.4 20 28.5 18.8 28.5 16.5C28.5 14.2 27.4 13 25.5 13H21.5V27" stroke="currentColor" stroke-width="1.3"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Didi Prestige</span>
+              <span class="brand-sub">Couture &bull; Dakar</span>
+            </span>
+          </a>
+          <p class="footer-about">
+            Maison de couture tradi-moderne basée aux Parcelles Assainies à Dakar. L’art du sur-mesure sénégalais, pensé pour aujourd’hui.
+          </p>
+          <div class="social-links" aria-label="Réseaux sociaux Didi Prestige">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+              </svg>
+            </a>
+            <a href="https://wa.me/221772225648" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#etapes">Votre tenue en 3 étapes</a></li>
+            <li><a href="#catalogue">Catalogue &amp; Tarifs</a></li>
+            <li><a href="#temoignages">Témoignages clients</a></li>
+          </ul>
+        </div>
+
+        <!-- Horaires -->
+        <div class="footer-col">
+          <h4>Horaires d’ouverture</h4>
+          <ul class="footer-hours">
+            <li><span>Lundi – Vendredi</span><span>09h30 – 19h30</span></li>
+            <li><span>Samedi</span><span>10h00 – 19h00</span></li>
+            <li><span>Dimanche</span><span>Sur rendez-vous</span></li>
+          </ul>
+          <p class="footer-hours-note">Essayages privés sur réservation uniquement.</p>
+        </div>
+
+        <!-- Contacts -->
+        <div class="footer-col">
+          <h4>Contacts</h4>
+          <ul class="footer-contacts">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Parcelles Assainies<br>Dakar, Sénégal</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <a href="tel:+221772225648">+221 77 222 56 48</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:bonjour@didiprestige.sn">bonjour@didiprestige.sn</a>
+            </li>
+          </ul>
+          <div class="footer-cta-group">
+            <a href="https://wa.me/221772225648?text=Bonjour%20Didi%20Prestige%2C%20je%20souhaite%20des%20informations%20pour%20une%20tenue%20sur%20mesure." target="_blank" rel="noopener noreferrer" class="footer-wa-btn">
+              Écrire sur WhatsApp
+            </a>
+            <button type="button" class="footer-contact-btn" data-open-contact>
+              Formulaire de contact
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Didi Prestige &mdash; Couture tradi-moderne à Dakar. Tous droits réservés.</p>
+        <p>Savoir-faire sénégalais &bull; Parcelles Assainies, Dakar</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a
+    href="https://wa.me/221772225648?text=Bonjour%20Didi%20Prestige%2C%20je%20souhaite%20commander%20une%20tenue%20sur%20mesure."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Discuter avec Didi Prestige sur WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+  </a>
+
+  <!-- =========================
+       MODALE DE COMMANDE / RDV
+  ========================== -->
+  <div class="modal-overlay" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Fermer la fenêtre">&times;</button>
+
+      <div id="modalFormWrap">
+        <span class="section-eyebrow">Atelier Didi Prestige</span>
+        <h3 id="modalTitle" class="modal-title">Réserver votre tenue</h3>
+        <p class="modal-subtitle">
+          Laissez vos coordonnées : notre équipe vous recontacte rapidement pour valider votre tissu et vos mesures.
+        </p>
+
+        <form id="orderForm" class="order-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">Nom complet *</label>
+              <input type="text" id="clientName" name="clientName" placeholder="Ex. Mariama Fall" required>
+            </div>
+            <div class="form-group">
+              <label for="clientPhone">Téléphone / WhatsApp *</label>
+              <input type="tel" id="clientPhone" name="clientPhone" placeholder="+221 77 000 00 00" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="selectedModel">Modèle ou service</label>
+            <select id="selectedModel" name="selectedModel">
+              <option value="Grand Boubou Émeraude">Grand Boubou Émeraude — 85 000 FCFA</option>
+              <option value="Grand Boubou Homme Royal">Grand Boubou Homme Royal — 90 000 FCFA</option>
+              <option value="Robe Tradi-Moderne Prestige">Robe Tradi-Moderne Prestige — 95 000 FCFA</option>
+              <option value="Ensemble Taille Basse Chic">Ensemble Taille Basse Chic — 55 000 FCFA</option>
+              <option value="Kaftan Signature Homme">Kaftan Signature Homme — 65 000 FCFA</option>
+              <option value="Ensemble Tunic Moderne">Ensemble Tunic Moderne — 75 000 FCFA</option>
+              <option value="Tenue Mariée & Ngente">Tenue Mariée &amp; Ngente — 140 000 FCFA</option>
+              <option value="Duo Couple Royal">Duo Couple Royal — 195 000 FCFA</option>
+              <option value="Parure Grand Boubou de Gala">Parure Grand Boubou de Gala — 125 000 FCFA</option>
+              <option value="Création sur mesure">Création sur mesure (autre modèle)</option>
+              <option value="Rendez-vous en atelier">Rendez-vous en atelier (Parcelles Assainies)</option>
+              <option value="Essayage privé ou commande diaspora">Essayage privé / commande diaspora</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fabricChoice">Votre tissu</label>
+              <select id="fabricChoice" name="fabricChoice">
+                <option value="Tissu sélectionné à l'atelier">Tissu sélectionné à l’atelier</option>
+                <option value="J'apporte mon propre coupon">J’apporte mon propre coupon</option>
+                <option value="À définir avec la styliste">À définir avec la styliste</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="measureChoice">Prise de mesures</label>
+              <select id="measureChoice" name="measureChoice">
+                <option value="En atelier (Parcelles Assainies)">En atelier (Parcelles Assainies)</option>
+                <option value="À domicile à Dakar">À domicile à Dakar</option>
+                <option value="Guidée en visio (diaspora)">Guidée en visio (diaspora)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="eventNote">Date d’événement ou précisions (optionnel)</label>
+            <textarea id="eventNote" name="eventNote" rows="2" placeholder="Ex. Baptême le 15 février, préférence broderie discrète..."></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            Envoyer ma demande
+          </button>
+        </form>
+      </div>
+
+      <div id="modalSuccessWrap" class="modal-success" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h3>Merci pour votre demande !</h3>
+        <p id="successMessage">
+          Votre demande a bien été préparée pour l’atelier Didi Prestige. Vous pouvez poursuivre immédiatement sur WhatsApp pour une confirmation rapide.
+        </p>
+        <div class="success-actions">
+          <a id="whatsappConfirmLink" href="https://wa.me/221772225648" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+            Confirmer sur WhatsApp
+          </a>
+          <button type="button" class="btn btn-outline btn-block" id="modalDoneBtn">
+            Retour au site
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================
+       MODALE DE CONTACT
+  ========================== -->
+  <div class="modal-overlay" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="contactModalClose" aria-label="Fermer le formulaire de contact">&times;</button>
+
+      <div id="contactFormWrap">
+        <span class="section-eyebrow">Didi Prestige &bull; Parcelles Assainies</span>
+        <h3 id="contactModalTitle" class="modal-title">Contactez-nous</h3>
+        <p class="modal-subtitle">
+          Une question, un devis ou une prise de rendez-vous ? Envoyez-nous un message, nous répondons rapidement.
+        </p>
+
+        <form id="contactForm" class="order-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Nom complet *</label>
+              <input type="text" id="contactName" name="contactName" placeholder="Ex. Ndeye Fatou Diagne" required>
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Téléphone / WhatsApp *</label>
+              <input type="tel" id="contactPhone" name="contactPhone" placeholder="+221 77 000 00 00" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactEmail">Email (optionnel)</label>
+              <input type="email" id="contactEmail" name="contactEmail" placeholder="exemple@email.com">
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Objet</label>
+              <select id="contactSubject" name="contactSubject">
+                <option value="Renseignement général">Renseignement général</option>
+                <option value="Demande de devis">Demande de devis</option>
+                <option value="Prise de rendez-vous à l'atelier">Prise de rendez-vous à l’atelier</option>
+                <option value="Commande diaspora">Commande diaspora</option>
+                <option value="Autre demande">Autre demande</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Votre message *</label>
+            <textarea id="contactMessage" name="contactMessage" rows="4" placeholder="Décrivez votre besoin, la tenue souhaitée ou vos disponibilités..." required></textarea>
+          </div>
+
+          <p class="form-error" id="contactFormError" role="alert" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            Envoyer le message
+          </button>
+        </form>
+      </div>
+
+      <div id="contactSuccessWrap" class="modal-success" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h3>Message prêt à envoyer !</h3>
+        <p id="contactSuccessMessage">
+          Merci de nous avoir contactés. Cliquez ci-dessous pour transmettre immédiatement votre message à notre atelier sur WhatsApp.
+        </p>
+        <div class="success-actions">
+          <a id="contactWhatsappLink" href="https://wa.me/221772225648" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+            Envoyer sur WhatsApp
+          </a>
+          <button type="button" class="btn btn-outline btn-block" id="contactDoneBtn">
+            Retour au site
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
