@@ -631,12 +631,19 @@ button {
   font-weight: 700;
   color: var(--emerald-900);
   line-height: 1.1;
+  font-variant-numeric: tabular-nums;
 }
 
-.hero-stat span {
+.hero-stat > span {
   font-size: 0.78rem;
   color: var(--ink-muted);
   margin-top: 0.15rem;
+}
+
+.hero-stat strong .counter {
+  font: inherit;
+  color: inherit;
+  margin-top: 0;
 }
 
 .hero-stat-divider {

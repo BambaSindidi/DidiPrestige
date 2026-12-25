@@ -353,6 +353,64 @@
     orderForm.reset();
   });
 
+  // --- Animation des chiffres clés (Hero) à l'ouverture ---
+  const counters = Array.from(document.querySelectorAll(".counter[data-count-to]"));
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function formatCounterValue(value, useFrFormat) {
+    if (!useFrFormat) return String(value);
+    return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00A0");
+  }
+
+  function animateCounter(el) {
+    const target = Number(el.dataset.countTo || 0);
+    const prefix = el.dataset.prefix || "";
+    const suffix = el.dataset.suffix || "";
+    const useFrFormat = el.dataset.format === "fr";
+    const duration = Number(el.dataset.duration || 1400);
+
+    if (prefersReducedMotion || target <= 0) {
+      el.textContent = `${prefix}${formatCounterValue(target, useFrFormat)}${suffix}`;
+      return;
+    }
+
+    const startTime = performance.now();
+
+    function step(now) {
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      // Courbe easeOutCubic pour un ralentissement élégant à la fin
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(eased * target);
+
+      el.textContent = `${prefix}${formatCounterValue(current, useFrFormat)}${suffix}`;
+
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = `${prefix}${formatCounterValue(target, useFrFormat)}${suffix}`;
+      }
+    }
+
+    el.textContent = `${prefix}0${suffix}`;
+    requestAnimationFrame(step);
+  }
+
+  if (counters.length > 0) {
+    const startCounters = () => {
+      setTimeout(() => {
+        counters.forEach((el) => animateCounter(el));
+      }, 180);
+    };
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", startCounters, { once: true });
+    } else {
+      startCounters();
+    }
+  }
+
   // --- Année dynamique footer ---
   const yearEl = document.getElementById("currentYear");
   if (yearEl) {
